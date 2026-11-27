@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "claude-toolkit",
+  "owner": {
+    "name": "Yusuf"
+  },
+  "metadata": {
+    "description": "Curated Claude Code skills for Laravel/PHP, mobile, game, desktop, MCP and everyday development.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "laravel-php",
+      "description": "Laravel, Eloquent, PHP type safety, static analysis and tooling",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/laravel-php/laravel-specialist",
+        "./skills/laravel-php/php-pro",
+        "./skills/laravel-php/sql-pro",
+        "./skills/laravel-php/eloquent-best-practices",
+        "./skills/laravel-php/laravel-api-resource-patterns",
+        "./skills/laravel-php/laravel-validation-patterns",
+        "./skills/laravel-php/laravel-authorization-patterns",
+        "./skills/laravel-php/laravel-middleware-patterns",
+        "./skills/laravel-php/laravel-blade-component-patterns",
+        "./skills/laravel-php/laravel-queue-patterns",
+        "./skills/laravel-php/laravel-caching-strategies",
+        "./skills/laravel-php/laravel-task-scheduling",
+        "./skills/laravel-php/laravel-notification-patterns",
+        "./skills/laravel-php/laravel-event-driven-architecture",
+        "./skills/laravel-php/laravel-feature-flags",
+        "./skills/laravel-php/laravel-tdd",
+        "./skills/laravel-php/laravel-systematic-debugging",
+        "./skills/laravel-php/laravel-brainstorming",
+        "./skills/laravel-php/spatie-laravel-php",
+        "./skills/laravel-php/spatie-security",
+        "./skills/laravel-php/laravel-advanced-concepts",
+        "./skills/laravel-php/phpstan-developer",
+        "./skills/laravel-php/php-type-safety",
+        "./skills/laravel-php/rector-developer",
+        "./skills/laravel-php/composer-upgrade"
+      ]
+    },
+    {
+      "name": "mobile",
+      "description": "React Native, Flutter and mobile app workflows",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/mobile/react-native-expert",
+        "./skills/mobile/flutter-expert",
+        "./skills/mobile/react-native-best-practices",
+        "./skills/mobile/upgrading-react-native",
+        "./skills/mobile/react-navigation",
+        "./skills/mobile/github-actions",
+        "./skills/mobile/react-native-skills"
+      ]
+    },
+    {
+      "name": "game-dev",
+      "description": "Game design and engine work (Unity, Godot, Unreal)",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/game-dev/game-developer",
+        "./skills/game-dev/game-development",
+        "./skills/game-dev/godot"
+      ]
+    },
+    {
+      "name": "desktop",
+      "description": "Desktop / PC apps: Electron, Tauri, C#, Python, CLI tools",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/desktop/csharp-developer",
+        "./skills/desktop/python-pro",
+        "./skills/desktop/cli-developer",
+        "./skills/desktop/electron-desktop",
+        "./skills/desktop/tauri-desktop"
+      ]
+    },
+    {
+      "name": "mcp-ai",
+      "description": "Building MCP servers, skills, prompts and LLM apps",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/mcp-ai/mcp-builder",
+        "./skills/mcp-ai/skill-creator",
+        "./skills/mcp-ai/claude-api",
+        "./skills/mcp-ai/writing-skills",
+        "./skills/mcp-ai/context-engineering",
+        "./skills/mcp-ai/mcp-developer",
+        "./skills/mcp-ai/prompt-engineer",
+        "./skills/mcp-ai/rag-architect"
+      ]
+    },
+    {
+      "name": "dev-workflow",
+      "description": "Planning, debugging, TDD, code review and shipping",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/dev-workflow/using-superpowers",
+        "./skills/dev-workflow/brainstorming",
+        "./skills/dev-workflow/writing-plans",
+        "./skills/dev-workflow/executing-plans",
+        "./skills/dev-workflow/systematic-debugging",
+        "./skills/dev-workflow/test-driven-development",
+        "./skills/dev-workflow/verification-before-completion",
+        "./skills/dev-workflow/requesting-code-review",
+        "./skills/dev-workflow/receiving-code-review",
+        "./skills/dev-workflow/using-git-worktrees",
+        "./skills/dev-workflow/subagent-driven-development",
+        "./skills/dev-workflow/dispatching-parallel-agents",
+        "./skills/dev-workflow/finishing-a-development-branch",
+        "./skills/dev-workflow/grill-me",
+        "./skills/dev-workflow/handoff",
+        "./skills/dev-workflow/improve-codebase-architecture",
+        "./skills/dev-workflow/git-guardrails-claude-code",
+        "./skills/dev-workflow/karpathy-guidelines",
+        "./skills/dev-workflow/security-and-hardening",
+        "./skills/dev-workflow/performance-optimization",
+        "./skills/dev-workflow/api-and-interface-design",
+        "./skills/dev-workflow/shipping-and-launch",
+        "./skills/dev-workflow/documentation-and-adrs",
+        "./skills/dev-workflow/ci-cd-and-automation",
+        "./skills/dev-workflow/code-simplification",
+        "./skills/dev-workflow/spatie-version-control"
+      ]
+    },
+    {
+      "name": "frontend-design",
+      "description": "UI engineering, design systems, accessibility, web testing, SEO",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/frontend-design/frontend-design",
+        "./skills/frontend-design/webapp-testing",
+        "./skills/frontend-design/web-artifacts-builder",
+        "./skills/frontend-design/theme-factory",
+        "./skills/frontend-design/canvas-design",
+        "./skills/frontend-design/algorithmic-art",
+        "./skills/frontend-design/frontend-ui-engineering",
+        "./skills/frontend-design/accessibility-engineering",
+        "./skills/frontend-design/browser-testing-with-devtools",
+        "./skills/frontend-design/react-best-practices",
+        "./skills/frontend-design/composition-patterns",
+        "./skills/frontend-design/web-design-guidelines",
+        "./skills/frontend-design/seo-analytics-auditor"
+      ]
+    },
+    {
+      "name": "documents",
+      "description": "Word, PDF, PowerPoint and Excel files",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/documents/docx",
+        "./skills/documents/pdf",
+        "./skills/documents/pptx",
+        "./skills/documents/xlsx"
+      ]
+    }
+  ]
+}

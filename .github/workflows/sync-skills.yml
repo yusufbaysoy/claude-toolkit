@@ -1,0 +1,48 @@
+name: Sync skills
+
+# Re-downloads every skill in sources.json at the latest upstream commit and opens
+# a pull request with whatever changed, so upstream edits are reviewed before they land.
+# Requires: Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests".
+
+on:
+  schedule:
+    - cron: '27 4 * * 1' # Mondays, 07:27 Türkiye time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-skills
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      - name: Sync skills from upstream
+        run: node scripts/sync-skills.mjs
+
+      - name: Open or update the pull request
+        uses: peter-evans/create-pull-request@v8
+        with:
+          branch: chore/sync-skills
+          delete-branch: true
+          commit-message: 'chore(skills): sync from upstream'
+          title: 'chore(skills): sync from upstream'
+          body: |
+            Weekly sync of every skill listed in `sources.json`.
+
+            Review the diff before merging: skills are instructions Claude will follow.
+            Exact upstream commits are in `sources.lock.json`.
+          labels: skills-sync

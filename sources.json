@@ -1,0 +1,473 @@
+{
+  "$comment": "Every vendored skill comes from here. Run `node scripts/sync-skills.mjs` to re-download them at the latest upstream commit. Only repositories with a license that allows redistribution are listed.",
+  "categories": {
+    "laravel-php": "Laravel, Eloquent, PHP type safety, static analysis and tooling",
+    "mobile": "React Native, Flutter and mobile app workflows",
+    "game-dev": "Game design and engine work (Unity, Godot, Unreal)",
+    "desktop": "Desktop / PC apps: Electron, Tauri, C#, Python, CLI tools",
+    "mcp-ai": "Building MCP servers, skills, prompts and LLM apps",
+    "dev-workflow": "Planning, debugging, TDD, code review and shipping",
+    "frontend-design": "UI engineering, design systems, accessibility, web testing, SEO",
+    "documents": "Word, PDF, PowerPoint and Excel files"
+  },
+  "sources": [
+    {
+      "repo": "anthropics/skills",
+      "license": "Apache-2.0",
+      "licenseFile": null,
+      "skills": [
+        {
+          "path": "skills/mcp-builder",
+          "category": "mcp-ai"
+        },
+        {
+          "path": "skills/skill-creator",
+          "category": "mcp-ai"
+        },
+        {
+          "path": "skills/claude-api",
+          "category": "mcp-ai"
+        },
+        {
+          "path": "skills/frontend-design",
+          "category": "frontend-design"
+        },
+        {
+          "path": "skills/webapp-testing",
+          "category": "frontend-design"
+        },
+        {
+          "path": "skills/web-artifacts-builder",
+          "category": "frontend-design"
+        },
+        {
+          "path": "skills/theme-factory",
+          "category": "frontend-design"
+        },
+        {
+          "path": "skills/canvas-design",
+          "category": "frontend-design"
+        },
+        {
+          "path": "skills/algorithmic-art",
+          "category": "frontend-design"
+        },
+        {
+          "path": "skills/docx",
+          "category": "documents"
+        },
+        {
+          "path": "skills/pdf",
+          "category": "documents"
+        },
+        {
+          "path": "skills/pptx",
+          "category": "documents"
+        },
+        {
+          "path": "skills/xlsx",
+          "category": "documents"
+        }
+      ]
+    },
+    {
+      "repo": "obra/superpowers",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "skills": [
+        {
+          "path": "skills/using-superpowers",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/brainstorming",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/writing-plans",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/executing-plans",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/systematic-debugging",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/test-driven-development",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/verification-before-completion",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/requesting-code-review",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/receiving-code-review",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/using-git-worktrees",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/subagent-driven-development",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/dispatching-parallel-agents",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/finishing-a-development-branch",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/writing-skills",
+          "category": "mcp-ai"
+        }
+      ]
+    },
+    {
+      "repo": "mattpocock/skills",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "skills": [
+        {
+          "path": "skills/productivity/grill-me",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/productivity/handoff",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/engineering/improve-codebase-architecture",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/misc/git-guardrails-claude-code",
+          "category": "dev-workflow"
+        }
+      ]
+    },
+    {
+      "repo": "forrestchang/andrej-karpathy-skills",
+      "license": "MIT",
+      "licenseFile": null,
+      "licenseNote": "Upstream declares the MIT license in its README; the repository has no separate LICENSE file.",
+      "skills": [
+        {
+          "path": "skills/karpathy-guidelines",
+          "category": "dev-workflow"
+        }
+      ]
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "skills": [
+        {
+          "path": "skills/security-and-hardening",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/performance-optimization",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/api-and-interface-design",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/shipping-and-launch",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/documentation-and-adrs",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/ci-cd-and-automation",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/code-simplification",
+          "category": "dev-workflow"
+        },
+        {
+          "path": "skills/context-engineering",
+          "category": "mcp-ai"
+        },
+        {
+          "path": "skills/frontend-ui-engineering",
+          "category": "frontend-design"
+        },
+        {
+          "path": "skills/accessibility-engineering",
+          "category": "frontend-design"
+        },
+        {
+          "path": "skills/browser-testing-with-devtools",
+          "category": "frontend-design"
+        }
+      ]
+    },
+    {
+      "repo": "jeffallan/claude-skills",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "skills": [
+        {
+          "path": "plugin/skills/laravel-specialist",
+          "category": "laravel-php"
+        },
+        {
+          "path": "plugin/skills/php-pro",
+          "category": "laravel-php"
+        },
+        {
+          "path": "plugin/skills/sql-pro",
+          "category": "laravel-php"
+        },
+        {
+          "path": "plugin/skills/react-native-expert",
+          "category": "mobile"
+        },
+        {
+          "path": "plugin/skills/flutter-expert",
+          "category": "mobile"
+        },
+        {
+          "path": "plugin/skills/game-developer",
+          "category": "game-dev"
+        },
+        {
+          "path": "plugin/skills/csharp-developer",
+          "category": "desktop"
+        },
+        {
+          "path": "plugin/skills/python-pro",
+          "category": "desktop"
+        },
+        {
+          "path": "plugin/skills/cli-developer",
+          "category": "desktop"
+        },
+        {
+          "path": "plugin/skills/mcp-developer",
+          "category": "mcp-ai"
+        },
+        {
+          "path": "plugin/skills/prompt-engineer",
+          "category": "mcp-ai"
+        },
+        {
+          "path": "plugin/skills/rag-architect",
+          "category": "mcp-ai"
+        }
+      ]
+    },
+    {
+      "repo": "iserter/laravel-claude-agents",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "skills": [
+        {
+          "path": "skills/eloquent-best-practices",
+          "category": "laravel-php"
+        },
+        {
+          "path": "skills/laravel-api-resource-patterns",
+          "category": "laravel-php"
+        },
+        {
+          "path": "skills/laravel-validation-patterns",
+          "category": "laravel-php"
+        },
+        {
+          "path": "skills/laravel-authorization-patterns",
+          "category": "laravel-php"
+        },
+        {
+          "path": "skills/laravel-middleware-patterns",
+          "category": "laravel-php"
+        },
+        {
+          "path": "skills/laravel-blade-component-patterns",
+          "category": "laravel-php"
+        },
+        {
+          "path": "skills/laravel-queue-patterns",
+          "category": "laravel-php"
+        },
+        {
+          "path": "skills/laravel-caching-strategies",
+          "category": "laravel-php"
+        },
+        {
+          "path": "skills/laravel-task-scheduling",
+          "category": "laravel-php"
+        },
+        {
+          "path": "skills/laravel-notification-patterns",
+          "category": "laravel-php"
+        },
+        {
+          "path": "skills/laravel-event-driven-architecture",
+          "category": "laravel-php"
+        },
+        {
+          "path": "skills/laravel-feature-flags",
+          "category": "laravel-php"
+        },
+        {
+          "path": "skills/laravel-tdd",
+          "category": "laravel-php"
+        },
+        {
+          "path": "skills/laravel-systematic-debugging",
+          "category": "laravel-php"
+        },
+        {
+          "path": "skills/laravel-brainstorming",
+          "category": "laravel-php"
+        }
+      ]
+    },
+    {
+      "repo": "spatie/guidelines-skills",
+      "license": "MIT",
+      "licenseFile": "LICENSE.md",
+      "skills": [
+        {
+          "path": "resources/boost/skills/spatie-laravel-php",
+          "category": "laravel-php"
+        },
+        {
+          "path": "resources/boost/skills/spatie-security",
+          "category": "laravel-php"
+        },
+        {
+          "path": "resources/boost/skills/spatie-version-control",
+          "category": "dev-workflow"
+        }
+      ]
+    },
+    {
+      "repo": "peterfox/agent-skills",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "skills": [
+        {
+          "path": "laravel-advanced-concepts",
+          "category": "laravel-php"
+        },
+        {
+          "path": "phpstan-developer",
+          "category": "laravel-php"
+        },
+        {
+          "path": "php-type-safety",
+          "category": "laravel-php"
+        },
+        {
+          "path": "rector-developer",
+          "category": "laravel-php"
+        },
+        {
+          "path": "composer-upgrade",
+          "category": "laravel-php"
+        }
+      ]
+    },
+    {
+      "repo": "callstackincubator/agent-skills",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "skills": [
+        {
+          "path": "skills/react-native-best-practices",
+          "category": "mobile"
+        },
+        {
+          "path": "skills/upgrading-react-native",
+          "category": "mobile"
+        },
+        {
+          "path": "skills/react-navigation",
+          "category": "mobile"
+        },
+        {
+          "path": "skills/github-actions",
+          "category": "mobile"
+        }
+      ]
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "license": "MIT",
+      "licenseFile": null,
+      "licenseNote": "Upstream declares the MIT license in its README; the repository has no separate LICENSE file.",
+      "skills": [
+        {
+          "path": "skills/react-native-skills",
+          "category": "mobile"
+        },
+        {
+          "path": "skills/react-best-practices",
+          "category": "frontend-design"
+        },
+        {
+          "path": "skills/composition-patterns",
+          "category": "frontend-design"
+        },
+        {
+          "path": "skills/web-design-guidelines",
+          "category": "frontend-design"
+        }
+      ]
+    },
+    {
+      "repo": "travisjneuman/.claude",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "skills": [
+        {
+          "path": "skills/game-development",
+          "category": "game-dev"
+        },
+        {
+          "path": "skills/electron-desktop",
+          "category": "desktop"
+        },
+        {
+          "path": "skills/tauri-desktop",
+          "category": "desktop"
+        },
+        {
+          "path": "skills/seo-analytics-auditor",
+          "category": "frontend-design"
+        }
+      ]
+    },
+    {
+      "repo": "Randroids-Dojo/Godot-Claude-Skills",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "licenseNote": "Upstream repository is marked deprecated; this is its last published version.",
+      "skills": [
+        {
+          "path": "skills/godot",
+          "category": "game-dev"
+        }
+      ]
+    }
+  ]
+}

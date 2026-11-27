@@ -1,0 +1,88 @@
+[submodule "mcp/servers/reference-servers"]
+	path = mcp/servers/reference-servers
+	url = https://github.com/modelcontextprotocol/servers.git
+	shallow = true
+[submodule "mcp/servers/context7"]
+	path = mcp/servers/context7
+	url = https://github.com/upstash/context7.git
+	shallow = true
+[submodule "mcp/servers/serena"]
+	path = mcp/servers/serena
+	url = https://github.com/oraios/serena.git
+	shallow = true
+[submodule "mcp/servers/desktop-commander"]
+	path = mcp/servers/desktop-commander
+	url = https://github.com/wonderwhy-er/DesktopCommanderMCP.git
+	shallow = true
+[submodule "mcp/servers/github"]
+	path = mcp/servers/github
+	url = https://github.com/github/github-mcp-server.git
+	shallow = true
+[submodule "mcp/servers/laravel-boost"]
+	path = mcp/servers/laravel-boost
+	url = https://github.com/laravel/boost.git
+	shallow = true
+[submodule "mcp/servers/mysql"]
+	path = mcp/servers/mysql
+	url = https://github.com/benborla/mcp-server-mysql.git
+	shallow = true
+[submodule "mcp/servers/laravel-mcp"]
+	path = mcp/servers/laravel-mcp
+	url = https://github.com/laravel/mcp.git
+	shallow = true
+[submodule "mcp/servers/php-sdk"]
+	path = mcp/servers/php-sdk
+	url = https://github.com/modelcontextprotocol/php-sdk.git
+	shallow = true
+[submodule "mcp/servers/php-mcp-server"]
+	path = mcp/servers/php-mcp-server
+	url = https://github.com/php-mcp/server.git
+	shallow = true
+[submodule "mcp/servers/playwright"]
+	path = mcp/servers/playwright
+	url = https://github.com/microsoft/playwright-mcp.git
+	shallow = true
+[submodule "mcp/servers/chrome-devtools"]
+	path = mcp/servers/chrome-devtools
+	url = https://github.com/ChromeDevTools/chrome-devtools-mcp.git
+	shallow = true
+[submodule "mcp/servers/unity"]
+	path = mcp/servers/unity
+	url = https://github.com/CoplayDev/unity-mcp.git
+	shallow = true
+[submodule "mcp/servers/godot"]
+	path = mcp/servers/godot
+	url = https://github.com/Coding-Solo/godot-mcp.git
+	shallow = true
+[submodule "mcp/servers/blender"]
+	path = mcp/servers/blender
+	url = https://github.com/ahujasid/blender-mcp.git
+	shallow = true
+[submodule "mcp/servers/mobile"]
+	path = mcp/servers/mobile
+	url = https://github.com/mobile-next/mobile-mcp.git
+	shallow = true
+[submodule "mcp/servers/figma"]
+	path = mcp/servers/figma
+	url = https://github.com/GLips/Figma-Context-MCP.git
+	shallow = true
+[submodule "mcp/servers/ollama-client"]
+	path = mcp/servers/ollama-client
+	url = https://github.com/jonigl/mcp-client-for-ollama.git
+	shallow = true
+[submodule "mcp/servers/fastmcp"]
+	path = mcp/servers/fastmcp
+	url = https://github.com/PrefectHQ/fastmcp.git
+	shallow = true
+[submodule "mcp/servers/python-sdk"]
+	path = mcp/servers/python-sdk
+	url = https://github.com/modelcontextprotocol/python-sdk.git
+	shallow = true
+[submodule "mcp/servers/typescript-sdk"]
+	path = mcp/servers/typescript-sdk
+	url = https://github.com/modelcontextprotocol/typescript-sdk.git
+	shallow = true
+[submodule "mcp/servers/inspector"]
+	path = mcp/servers/inspector
+	url = https://github.com/modelcontextprotocol/inspector.git
+	shallow = true

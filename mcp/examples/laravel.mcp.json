@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "laravel-boost": {
+      "command": "php",
+      "args": ["artisan", "boost:mcp"]
+    },
+    "mysql": {
+      "command": "npx",
+      "args": ["-y", "@benborla29/mcp-server-mysql"],
+      "env": {
+        "MYSQL_HOST": "${DB_HOST:-127.0.0.1}",
+        "MYSQL_PORT": "${DB_PORT:-3306}",
+        "MYSQL_USER": "${DB_USERNAME:-root}",
+        "MYSQL_PASS": "${DB_PASSWORD:-}",
+        "MYSQL_DB": "${DB_DATABASE}"
+      }
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["@playwright/mcp@latest"]
+    },
+    "context7": {
+      "type": "http",
+      "url": "https://mcp.context7.com/mcp",
+      "headers": { "Authorization": "Bearer ${CONTEXT7_API_KEY}" }
+    }
+  }
+}
