@@ -1,7 +1,7 @@
 # Upstream
 
-- Source: https://github.com/mattpocock/skills/tree/6f7f7831a625f040a8e06a0e7954826b87ce775a/skills/misc/git-guardrails-claude-code
-- Commit: `6f7f7831a625f040a8e06a0e7954826b87ce775a`
+- Source: https://github.com/mattpocock/skills/tree/adadb05629fd2a12717e1db6b4aa698116b6c3c9/skills/misc/git-guardrails-claude-code
+- Commit: `adadb05629fd2a12717e1db6b4aa698116b6c3c9`
 - License: MIT (see the license file in this folder)
 
 This folder is an unmodified copy, kept in sync by `scripts/sync-skills.mjs`.

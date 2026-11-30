@@ -86,7 +86,7 @@ Then pick extras from the **[MCP catalog](mcp/README.md)** (Laravel Boost, MySQL
 
 | Skill | What it does | Author |
 |---|---|---|
-| [`laravel-specialist`](skills/laravel-php/laravel-specialist/SKILL.md) | Build and configure Laravel 10+ applications, including creating Eloquent models and relationships, implementing Sanctum authentication, configuring Horizon queues,… | [jeffallan/claude-skills](https://github.com/jeffallan/claude-skills) |
+| [`laravel-specialist`](skills/laravel-php/laravel-specialist/SKILL.md) | Build and configure Laravel 12+ applications, including creating Eloquent models and relationships, implementing Sanctum authentication, configuring Horizon queues,… | [jeffallan/claude-skills](https://github.com/jeffallan/claude-skills) |
 | [`php-pro`](skills/laravel-php/php-pro/SKILL.md) | Use when building PHP applications with modern PHP 8.3+ features, Laravel, or Symfony frameworks. Invokes strict typing, PHPStan level 9, async patterns with Swoole,… | [jeffallan/claude-skills](https://github.com/jeffallan/claude-skills) |
 | [`sql-pro`](skills/laravel-php/sql-pro/SKILL.md) | Optimizes SQL queries, designs database schemas, and troubleshoots performance issues. Use when a user asks why their query is slow, needs help writing complex joins or… | [jeffallan/claude-skills](https://github.com/jeffallan/claude-skills) |
 | [`eloquent-best-practices`](skills/laravel-php/eloquent-best-practices/SKILL.md) | Best practices for Laravel Eloquent ORM including query optimization, relationship management, and avoiding common pitfalls like N+1 queries. | [iserter/laravel-claude-agents](https://github.com/iserter/laravel-claude-agents) |
@@ -145,7 +145,7 @@ Then pick extras from the **[MCP catalog](mcp/README.md)** (Laravel Boost, MySQL
 
 | Skill | What it does | Author |
 |---|---|---|
-| [`csharp-developer`](skills/desktop/csharp-developer/SKILL.md) | Use when building C# applications with .NET 8+, ASP.NET Core APIs, or Blazor web apps. Builds REST APIs using minimal or controller-based routing, configures database… | [jeffallan/claude-skills](https://github.com/jeffallan/claude-skills) |
+| [`csharp-developer`](skills/desktop/csharp-developer/SKILL.md) | Use when building C# applications with .NET 10+, ASP.NET Core APIs, or Blazor web apps. Builds REST APIs using minimal or controller-based routing, configures database… | [jeffallan/claude-skills](https://github.com/jeffallan/claude-skills) |
 | [`python-pro`](skills/desktop/python-pro/SKILL.md) | Use when building Python 3.11+ applications requiring type safety, async programming, or robust error handling. Generates type-annotated Python code, configures mypy in… | [jeffallan/claude-skills](https://github.com/jeffallan/claude-skills) |
 | [`cli-developer`](skills/desktop/cli-developer/SKILL.md) | Use when building CLI tools, implementing argument parsing, or adding interactive prompts. Invoke for parsing flags and subcommands, displaying progress bars and… | [jeffallan/claude-skills](https://github.com/jeffallan/claude-skills) |
 | [`electron-desktop`](skills/desktop/electron-desktop/SKILL.md) | Desktop application development with Electron for Windows, macOS, and Linux. Use when building cross-platform desktop apps, implementing native OS features, or… | [travisjneuman/.claude](https://github.com/travisjneuman/.claude) |

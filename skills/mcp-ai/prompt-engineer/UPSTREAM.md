@@ -1,7 +1,7 @@
 # Upstream
 
-- Source: https://github.com/jeffallan/claude-skills/tree/bdbd3bb9179a3512b92d2b0ce593b42e4b8fd819/plugin/skills/prompt-engineer
-- Commit: `bdbd3bb9179a3512b92d2b0ce593b42e4b8fd819`
+- Source: https://github.com/jeffallan/claude-skills/tree/1a775596d759afe95f8da46408972bc551af38b5/plugin/skills/prompt-engineer
+- Commit: `1a775596d759afe95f8da46408972bc551af38b5`
 - License: MIT (see the license file in this folder)
 
 This folder is an unmodified copy, kept in sync by `scripts/sync-skills.mjs`.
