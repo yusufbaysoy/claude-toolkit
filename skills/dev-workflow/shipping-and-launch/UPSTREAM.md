@@ -1,7 +1,7 @@
 # Upstream
 
-- Source: https://github.com/addyosmani/agent-skills/tree/e997ac5b9a74eab332d5e9793bb38a38c8cfdd74/skills/shipping-and-launch
-- Commit: `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74`
+- Source: https://github.com/addyosmani/agent-skills/tree/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/shipping-and-launch
+- Commit: `6d9652ef3c1d10676d2bd61284e66c86cd3c6b41`
 - License: MIT (see the license file in this folder)
 
 This folder is an unmodified copy, kept in sync by `scripts/sync-skills.mjs`.

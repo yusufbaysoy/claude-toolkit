@@ -1,7 +1,7 @@
 # Upstream
 
-- Source: https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills
-- Commit: `22f0b463e7a5e579904dd6211a520321035526f7`
+- Source: https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-skills
+- Commit: `522986dabe61efd8bee711a6ffe30df679cf6195`
 - License: MIT (see the license file in this folder)
 
 This folder is an unmodified copy, kept in sync by `scripts/sync-skills.mjs`.

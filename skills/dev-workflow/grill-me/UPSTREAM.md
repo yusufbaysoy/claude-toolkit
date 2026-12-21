@@ -1,7 +1,7 @@
 # Upstream
 
-- Source: https://github.com/mattpocock/skills/tree/6f7f7831a625f040a8e06a0e7954826b87ce775a/skills/productivity/grill-me
-- Commit: `6f7f7831a625f040a8e06a0e7954826b87ce775a`
+- Source: https://github.com/mattpocock/skills/tree/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/productivity/grill-me
+- Commit: `6634aff3416b6cd9cc6ac825ab68349096ff35eb`
 - License: MIT (see the license file in this folder)
 
 This folder is an unmodified copy, kept in sync by `scripts/sync-skills.mjs`.

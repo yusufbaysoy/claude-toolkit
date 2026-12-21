@@ -1,7 +1,7 @@
 # Upstream
 
-- Source: https://github.com/jeffallan/claude-skills/tree/bdbd3bb9179a3512b92d2b0ce593b42e4b8fd819/plugin/skills/game-developer
-- Commit: `bdbd3bb9179a3512b92d2b0ce593b42e4b8fd819`
+- Source: https://github.com/jeffallan/claude-skills/tree/2a775921812cc1621a104c29adc2a72d0d243b9d/plugin/skills/game-developer
+- Commit: `2a775921812cc1621a104c29adc2a72d0d243b9d`
 - License: MIT (see the license file in this folder)
 
 This folder is an unmodified copy, kept in sync by `scripts/sync-skills.mjs`.

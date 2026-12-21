@@ -1,7 +1,7 @@
 # Upstream
 
-- Source: https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/mcp-builder
-- Commit: `e4bb5d960d87126ff3b3a8af1a104b7db67560ba`
+- Source: https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/mcp-builder
+- Commit: `c82f95bc9d46711013adb11f692bcd915f559ce0`
 - License: Apache-2.0 (see the license file in this folder)
 
 This folder is an unmodified copy, kept in sync by `scripts/sync-skills.mjs`.
